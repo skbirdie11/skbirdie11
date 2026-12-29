@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Srikar Kodiganti — mechanical engineering, robotics, design and research.">
+<title>Srikar Kodiganti — engineering portfolio</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap header">
+  <a class="wordmark" href="#top" aria-label="Home">srik<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a><button id="theme" aria-label="Switch color theme" type="button" title="Switch color theme">◐</button></nav>
+</header>
+<main id="main" class="wrap">
+<section class="intro" id="top">
+  <p class="meta">MECHANICAL DESIGN / ROBOTICS / RESEARCH</p>
+  <h1>Srikar<br>Kodiganti<span>.</span></h1>
+  <div class="intro-bottom"><p>Undergraduate engineering student at Penn State, pursuing mechanical engineering through hands-on design, robotics and biomedical research.</p><a class="quiet-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a></div>
+</section>
+<section id="work" class="section">
+  <div class="section-head"><h2>Selected work</h2><span class="meta">2026 — PRESENT</span></div>
+  <article class="project">
+    <div class="visual"><img src="./extended.webp" alt="CAD render of five articulated white digits attached to a black palm enclosure"><span class="visual-label">FUSION 360 / V2</span></div>
+    <div class="project-body">
+      <div class="project-title"><h3>Biomimetic robotic hand</h3><span class="status"><i></i> In development</span></div>
+      <p>Independent mechanical design of a modular, five-digit hand with anatomically inspired articulation, internal tendon guides and a removable palm cover.</p>
+      <div class="stats"><div><strong>5</strong><small>Digits</small></div><div><strong>14</strong><small>Revolute joints</small></div><div><strong>2</strong><small>Channels per digit</small></div></div>
+      <button class="expand" type="button" aria-expanded="false" aria-controls="details" id="expand">View project details <span aria-hidden="true">+</span></button>
+    </div>
+    <div id="details" hidden>
+      <div class="detail-grid">
+        <div><h4>Design approach</h4><p>Modeling individual finger segments, hinge pins and housing components enabled a modular assembly. CAD joint position and interference checks guided refinements to the geometry and clearances.</p></div>
+        <div><h4>Next steps</h4><p>Print a test finger, check fit and tendon friction, then develop servo-based actuation, a wrist interface and physical grasp tests.</p></div>
+      </div>
+      <div class="gallery"><div class="gallery-top"><h4>Grasp configurations</h4><div class="tabs" role="group" aria-label="Grasp configuration"><button class="tab" data-pose="extended" aria-pressed="true">Extended</button><button class="tab" data-pose="grasp" aria-pressed="false">Power grasp</button><button class="tab" data-pose="pinch" aria-pressed="false">Precision pinch</button></div></div><img id="pose" src="./extended.webp" alt="Extended hand CAD pose"><p id="caption" aria-live="polite">Extended configuration — static CAD pose.</p></div>
+      <div class="detail-grid media-grid">
+        <figure><img src="./tendon.webp" alt="Longitudinal finger section showing dual tendon channels and hinge pins" loading="lazy"><figcaption><strong>Internal routing</strong><p>Section analysis through a finger reveals the dual channels and joint geometry.</p></figcaption></figure>
+        <figure><video controls playsinline preload="metadata" poster="./assembly-poster.jpg" aria-label="Exploded assembly CAD animation"><source src="./assembly.mp4" type="video/mp4"></video><figcaption><strong>Exploded assembly</strong><p>CAD animation showing the modular construction and selected hinge pins.</p></figcaption></figure>
+      </div>
+      <p class="note">The renders and animation represent CAD poses and assembly geometry. Fabrication, Arduino integration and physical performance testing are still pending.</p>
+    </div>
+  </article>
+</section>
+<section id="research" class="section">
+  <div class="section-head"><h2>Research</h2></div>
+  <article class="entry"><div class="entry-meta"><span>2026 — Present</span><strong>Penn State</strong></div><div><h3>Dynamic haptic feedback</h3><p class="subtitle">Undergraduate researcher</p><p>Reviewing needle–tissue interaction forces, puncture mechanics and tissue resistance to inform haptic force feedback in medical simulations.</p><div class="tags"><span>Haptics</span><span>Biomechanics</span><span>Literature review</span></div></div></article>
+  <article class="entry"><div class="entry-meta"><span>Summer 2025</span><strong>Widener University</strong></div><div><h3>Porous PEEK structures</h3><p class="subtitle">Biomedical engineering research intern</p><p>Assisted research on porous PEEK structures by modeling geometries in Fusion 360, fabricating specimens and performing compression tests with stress–strain analysis.</p><div class="tags"><span>CAD</span><span>Additive manufacturing</span><span>Mechanical testing</span></div></div></article>
+</section>
+<section id="about" class="section">
+  <div class="section-head"><h2>About</h2></div>
+  <div class="about-grid"><div><p class="about-lead">I’m drawn to the intersection of mechanical systems, useful technology and hands-on experimentation.</p><p>My interests include robotics, biomedical engineering and computational approaches to design. I’m currently building my engineering skills through research, independent projects and team design work.</p></div><div><h3>Skills</h3><div class="tags"><span>Fusion 360</span><span>CAD assemblies</span><span>3D printing</span><span>Compression testing</span><span>Data analysis</span></div><h3 class="space">Involvement</h3><p>ASME student design competition team · Eagle Scout</p></div></div>
+</section>
+</main>
+<footer class="wrap footer"><span>© <span id="year">2026</span> Srikar Kodiganti</span><a href="#top">Back to top ↑</a></footer>
+<script src="./script.js"></script>
+</body>
+</html>
